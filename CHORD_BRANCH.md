@@ -21,7 +21,7 @@ Base: `develop` at `bd8612a78`.
 | #2018 | `jbm/bb-stokes` | `860b041da` | 2026-12-11 | 2026-12-12 | cudaBasebandBeamPower: four polarization products in place of the summed power; sumBBBeamPower: one frame per beam with its own cadence, truncation and write switch (`/updatable_config/bb_beam_outputs`), `beam_id` in chordMetadata |
 | #2019 | `jbm/bb-fixed-pointing` | `85dcc443a` | 2026-12-11 | 2026-12-12 | setBBBeams: a tracking beam can have a fixed pointing (`az_deg`, `el_deg`); choco's tracking job sends them |
 | #2022 | `jbm/bb-beam-dump` | `764facc0d` | 2026-12-11 | 2026-12-12 | basebandDumpBeamformer: a dump request with `beamformed` gives the beams, formed on the CPU with the phases of the time; not in the site config yet |
-| #1995 | `pilotproxy-fixed-word` | `0d5b60661` | 2026-12-11 | 2026-12-11 | PilotProxy: fixed-word detector (core 6.0.0), DTV gate, relay and bundles (`dtv_gate` and `dtv_relay` off by default; holds #2004 to #2007) |
+| #1995 | `pilotproxy-fixed-word` | `bdd8725a4` | 2026-12-11 | 2026-12-11 | PilotProxy: fixed-word detector (core 6.0.0), DTV gate, relay and bundles (`dtv_gate` and `dtv_relay` off by default; holds #2004 to #2007) |
 | #2008 | `n2accumulate-dtv-gate` | `d9d04ae87` | 2026-12-11 | 2026-12-11 | N2Accumulate: optional DTV gate input (its head is in the branch of #1995) |
 | #1984 | `jbm/eigen-baseline-mask` | `c31210990` | 2026-12-03 | 2026-12-11 | EigenN2Iter: mask the baselines shorter than `min_baseline_m` (15 m in the pathfinder config) |
 
